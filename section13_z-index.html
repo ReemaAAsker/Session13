@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            * {
+                margin: 0px;
+            }
+
+            body {
+
+                background-color: brown;
+            }
+
+            section {
+                margin-top: 100px;
+                background-color: burlywood;
+                height: 100px;
+                position: relative;
+            }
+
+            div {
+                height: 50px;
+                width: 100px;
+                position: absolute;
+            }
+
+            .red {
+                /* background-color: red; */
+                background-image: url('images.png');
+                background-position: center;
+                border-radius: 10px;
+                border: solid 5px white;
+                background-repeat: no-repeat;
+                background-size: cover;
+                /* z-index: 3; */
+            }
+
+            .green {
+                background-color: green;
+                top: 15px;
+                left: 80px;
+                background-image: url('master.png');
+                background-position: center;
+                border-radius: 10px;
+                border: solid 5px white;
+                background-repeat: no-repeat;
+                background-size: cover;
+                /* z-index: 2; */
+            }
+
+            .blue {
+                background-color: blue;
+                top: 25px;
+                left: 150px;
+                background-image: url('pioneer.png');
+                border-radius: 10px;
+                border: solid 5px white;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+
+                /* z-index: 1; */
+            }
+
+            p {
+                margin-top: 50px;
+                color: white;
+
+            }
+
+            ol,
+            ul {
+                /* list-style-type:
+                    square; */
+
+                /* list-style-position: inside;
+                list-style-image: url('pen.png'); */
+                list-style: square inside;
+            }
+
+            li {
+                background-color: yellow;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h2>Payment Methods</h2>
+
+        <section>
+            <div class="red"></div>
+            <div class="green"></div>
+
+            <div class="blue"></div>
+        </section>
+
+
+        <p>List Style </p>
+        <p> Unorderd list </p>
+
+        <ul>
+            <li>
+                Osama
+            </li>
+            <li>
+                Ahmed
+            </li>
+            <li>
+                Muhammad
+            </li>
+        </ul>
+        <p>Orderd list</p>
+        <ol>
+            <li>
+                Step1
+            </li>
+            <li>
+                Step2
+
+            </li>
+            <li>
+                Step3
+
+            </li>
+        </ol>
+    </body>
+
+</html>
+<!-- 
+z-index >> layers
+
+
+list-style-types
+list-style-image
+list-style-position
+-->
